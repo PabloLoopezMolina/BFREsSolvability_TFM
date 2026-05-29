@@ -10,5 +10,11 @@ En concreto, se han implementado de manera práctica todos los resultados y prop
 
 D.Lobo, P. López-Molina. Characterizing the Solvability of Bipolar Equations in the Unit Interval. Contemporary Mathematics, 2026.
 
+
+Contenido del repositorio:
+* "BFREsSolvability_TFM.ipynb": Código principal en Python con todo los contenidos teóricos de la memoria implementados de manera computacional.
+* "BFREsSolvability_TFM.html": Código principal en formato HTML por si fuese preferible por el lector.
+* "fuzzy_db": Base de datos con distintos operadores lógicos usualmente consideradores en la bibliografía.
+
 Autor: Pablo López Molina (Universidad de Cádiz).
 
